@@ -1,0 +1,630 @@
+/* --------- Base / Reset --------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Gill Sans', sans-serif;
+}
+
+/* Preserve single source of truth for fonts */
+body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #222;
+    background: #fff;
+    line-height: 1.4;
+}
+
+/* --------- Hero / Navbar --------- */
+.hero {
+    min-height: 100vh;
+    background-color: #fff0f5;
+    width: 100%;
+    display: block;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background-color: #f5fffa;
+    gap: 12px;
+    position: relative;
+    z-index: 20;
+}
+
+.logo {
+    color: #505050;
+    font-size: 28px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.logo span {
+    color: rgb(41, 41, 131);
+}
+
+/* nav list */
+nav ul {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    list-style: none;
+    padding-left: 0;
+}
+
+nav ul li {
+    display: inline-block;
+}
+
+nav ul li a {
+    font-size: 15px;
+    color: rgb(41, 41, 131);;
+    text-decoration: none;
+    font-weight: 700;
+    text-transform: capitalize;
+    padding: 10px 14px;
+    display: inline-block;
+}
+
+nav ul li a:hover {
+    color: #f9004d;
+    transition: .25s;
+}
+
+/* subscribe button (keeps original look) */
+
+
+/* --------- Hero content --------- */
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 8%;
+    gap: 40px;
+    height: calc(100vh - 90px);
+}
+
+.content {
+    max-width: 55%;
+}
+
+h1 {
+    color: #505050;
+    margin: 16px 0;
+    font-size: 64px;
+    line-height: 1.03;
+    font-weight: 800;
+}
+
+h1 span {
+    color: rgb(98, 98, 213);;
+}
+
+h3 {
+    color: #191919;
+    margin-bottom: 28px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+h4 {
+    color: rgba(240, 10, 240, 0.8);
+    font-size: 18px;
+    letter-spacing: 1.5px;
+    font-weight: 600;
+}
+
+/* newsletter */
+.newslatter form {
+    width: 380px;
+    max-width: 100%;
+    position: relative;
+}
+
+.newslatter form input[type="email"] {
+    width: 100%;
+    padding: 12px 140px 12px 14px;
+    border: 2px solid blue;
+    outline: none;
+    border-radius: 28px;
+    font-size: 14px;
+}
+
+.newslatter form input[type="submit"] {
+    position: absolute;
+    padding: 8px 20px;
+    border: none;
+    outline: none;
+    border-radius: 24px;
+    background-color: rgb(98, 98, 213);
+    color: white;
+    top: 6px;
+    right: 6px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* hero image */
+.hero-content img {
+    width: 350px;
+    height: 450px;
+    border-radius: 10px;
+    object-fit: cover;
+    display: block;
+}
+
+/* --------- About --------- */
+.about {
+    width: 100%;
+    padding: 80px 0;
+    background-color: #f5fffa;
+}
+
+.about img {
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.about-text {
+    width: 550px;
+    padding-top: 40px;
+}
+
+.main {
+    width: 1130px;
+    max-width: 95%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 28px;
+}
+
+/* about text */
+.about-text h2 {
+    color: black;
+    font-size: 52px;
+    text-transform: capitalize;
+    margin-bottom: 12px;
+}
+
+.about-text h5 {
+    color: black;
+    font-size: 20px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.about-text p {
+    color: black;
+    font-size: 16px;
+    letter-spacing: 0.2px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.about button {
+    font-size: 14px;
+    background-color: rgb(58, 58, 188);
+    color: white;
+    border: 2px solid transparent;
+    font-weight: 700;
+    padding: 8px 20px;
+    border-radius: 28px;
+}
+
+/* --------- Services --------- */
+.service {
+    background-color: #dbe9f4;
+    width: 100%;
+    padding: 80px 0;
+}
+
+.title h2 {
+    font-size: 48px;
+    color: #191919;
+    max-width: 1100px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.title p {
+    max-width: 900px;
+    margin: 12px auto 40px;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* cards */
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.card {
+    height: 350px;
+    width: 335px;
+    padding: 18px 22px;
+    background: #f5fffa;
+    border-radius: 18px;
+    margin: 10px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.card:hover {
+    background-color: rgb(181, 181, 214);
+    transition: all;
+}
+
+.card i {
+    font-size: 42px;
+    margin-bottom: 12px;
+    color: #191919;
+}
+
+.card h5 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.pra p {
+    font-size: 15px;
+    color: rgba(12, 1, 12, 0.8);
+    line-height: 1.6;
+}
+
+/* read more button */
+.card .button {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 14px;
+    background-color: rgb(66, 66, 203);
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: 700;
+    padding: 8px 18px;
+    border-radius: 24px;
+}
+
+/* --------- Contact & Footer --------- */
+.pf-section {
+    padding: 60px 18px;
+    background: #ffffff;
+    color: #222;
+    font-family: "Inter", sans-serif;
+}
+
+.pf-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.pf-title {
+    font-size: 34px;
+    padding-bottom: 10px;
+    margin: 0 0 6px;
+    font-weight: 700;
+}
+
+.pf-sub {
+    margin: 0 0 28px;
+    color: #666;
+    font-size: 16px;
+}
+
+.pf-contact-wrap {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.pf-contact-info,
+.pf-contact-form {
+    background: #ffe5d1;
+    padding: 16px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(12, 20, 40, 0.04);
+}
+
+.pf-row {
+    display: flex;
+    gap: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+}
+
+.pf-field {
+    flex: 1 1 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.pf-field-full {
+    flex: 1 1 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.pf-contact-form input,
+.pf-contact-form textarea {
+    border: 1px solid #e0e6ef;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.pf-contact-form input:focus,
+.pf-contact-form textarea:focus {
+    border-color: #b49b81;
+    box-shadow: 0 6px 18px rgba(216, 150, 100, 0.08);
+}
+
+.pf-btn {
+    background: rgb(104, 104, 219);
+    color: #fff;
+    border: 0;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer {
+    width: 100%;
+    padding: 100px 15%;
+    background-color: #f5fffa;
+    color: #222;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+
+.footer div h3 {
+    font-weight: bold;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.footer div {
+    text-align: center;
+}
+
+.col-1 a {
+    display: block;
+    color: black;
+    margin-bottom: 10px;
+    transition: transform .5s;
+}
+
+.col-1 a:hover {
+    color: #e83e8c;
+    transform: scale(1.1);
+}
+
+.col-2 {
+    flex-grow: 2;
+}
+
+.col-2 button:hover {
+    background: #191919;
+    color: white;
+    transition: 0.7s;
+}
+
+.col-2 form input {
+    background: #2b7a2b;
+}
+
+.footer form input {
+    width: 400px;
+    height: 45px;
+    border-radius: 5px;
+    background: #000;
+    color: white;
+    text-align: center;
+    margin: 20px 0px 40px;
+    outline: none;
+    border: none;
+}
+
+.footer form button {
+    background-color: transparent;
+    border: 2px solid #191919;
+    color: black;
+    border-radius: 30px;
+    padding: 10px 30px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.socail-icons {
+    margin-top: 30px;
+
+}
+
+.socail-icons i {
+    font-size: 22px;
+    margin: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    background-color: rgb(75, 75, 206);
+    padding: 10px;
+    border-radius: 50%;
+    color: white;
+}
+
+/* Tables and skills */
+.overflow-x-auto {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Inter", Arial, sans-serif;
+    min-width: 500px;
+}
+
+.custom-table thead {
+    background-color: rgb(62, 62, 164);
+    color: #fff;
+}
+
+.custom-table th,
+.custom-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 14px;
+    text-align: left;
+}
+
+.custom-table tbody th:first-child {
+    text-align: center;
+    width: 50px;
+}
+
+.custom-table tbody tr:nth-child(odd) {
+    background-color: #f8f8f8;
+}
+
+.custom-table tbody tr:hover {
+    background-color: #ffe5d1;
+    transition: background-color .2s;
+}
+
+.pf-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+    padding-top: 36px;
+}
+
+.pf-skill-card {
+    padding: 14px;
+    border-radius: 10px;
+    background: #f8f9fb;
+    box-shadow: 0 2px 6px rgba(13, 22, 40, 0.04);
+}
+
+.pf-progress {
+    height: 10px;
+    width: 100%;
+    background: #e9eef6;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.pf-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, rgb(54, 54, 144), rgb(47, 47, 146));
+    border-radius: 999px;
+    transition: width .9s cubic-bezier(.2, .9, .4, 1);
+}
+
+/* --------- Mobile Menu Toggle (injected by JS) --------- */
+.mobile-toggle {
+    display: none;
+    /* shown on small screens by media query */
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 0;
+    background: transparent;
+}
+
+/* animated bars */
+.mobile-toggle .bar {
+    width: 22px;
+    height: 2px;
+    background: #191919;
+    display: block;
+    margin: 3px 0;
+    transition: all .25s ease;
+}
+
+/* when nav is open, class 'nav-open' is set on nav by JS */
+nav.nav-open ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+    background: #f5fffa;
+    padding: 14px;
+    border-radius: 8px;
+    position: absolute;
+    top: 68px;
+    right: 8%;
+    width: 220px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+nav.nav-open .mobile-toggle .bar:nth-child(1) {
+    transform: translateY(6px) rotate(45deg);
+    width: 22px;
+}
+
+nav.nav-open .mobile-toggle .bar:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0.2);
+}
+
+nav.nav-open .mobile-toggle .bar:nth-child(3) {
+    transform: translateY(-6px) rotate(-45deg);
+    width: 22px;
+}
+
+/* Make sure nav ul default style on small screens is hidden (controlled below) */
+
+/* --------- Responsive Breakpoints --------- */
+
+/* Large laptops and down */
+@media (max-width: 1200px) {
+    h1 {
+        font-size: 56px;
+    }
+
+    .about-text h2 {
+        font-size: 44px;
+    }
+
+    .hero-content {
+        gap: 28px;
+        padding-top: 28px;
+    }
+
+    .hero-content img {
+        width: 360px;
+    }
+
+    .main {
+        gap: 20px;
+    }
+}
